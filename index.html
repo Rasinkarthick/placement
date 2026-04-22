@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<style>
+    body{
+        margin : 0;
+        fornt-family: Arial, Helvetica, sans-serif;
+    }
+    .nav{
+        display: flex;
+        justify-content: space-around;
+        background-color: rgb(31, 38, 49);
+        text-align: center;
+        padding: 20px;
+        color: white;
+        flex-direction: column;
+    }
+    .nav-links a{
+        text-decoration: none;
+        color: white;
+        padding: 15px;
+    }
+    .nav-links a:hover{
+        color: brown;
+    }
+    header{
+        margin: 50px;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        background-color: rgb(0, 174, 255);
+        height: 15rem;
+    }
+    .button{
+        background-color: rgb(31, 38, 49);
+        color: white;
+        padding: 10px;
+        margin-top: 15px;
+        text-align: center;
+        border: none;
+        border-radius: 5px;
+    }
+
+    .feature-container{
+        display: flex;
+        gap: 20px;
+        justify-content: space-around;
+        align-items: center;
+        flex-wrap: wrap;
+        margin: 50px;
+    }
+
+    .flex-item{
+        flex: 1 1 400px;
+        max-width: 450px;
+        display: flex;
+        flex-direction: column;
+        background-color: white;
+        border-radius: 10px;
+        overflow: hidden;
+        box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    }
+    .flex-item img{
+        width: 100%;
+        height: auto;
+        object-fit: cover;
+        display: block;
+    }
+    .flex-content{
+        padding: 20px;
+    }
+    .flex-content h3{
+        margin-top: 0;
+        color: rgb(55, 151, 189);
+        margin: 10px;
+    }
+    .flex-item:hover{
+        transform: translateY(-5px);
+    }
+    .image-gallery{
+        display: flex;
+        gap: 30px;
+        justify-content: center;
+        flex-wrap: wrap;
+        /* width: 80%; */
+        margin: 40px auto;
+    }
+    .images{
+        flex: 1 1 500px;
+        max-width: 400px;
+        max-height: 400px;
+        border: 2px solid black;
+        display: flex;
+        flex-direction: column;
+        border-radius: 10px;
+        overflow: hidden;
+    }
+    .images img:hover{
+        transform: scale(1.05);
+        transition: 500ms;
+    }
+    footer{
+        background-color: rgb(31, 38, 49);
+        display: flex;
+        justify-content: space-around;
+        color: white;
+    }
+    .footer-content{
+        display: flex;
+        flex-direction: column;
+        gap: 10px;
+        flex-wrap: wrap;
+        max-width: 25%;
+    }
+
+    .footer-content a{
+        text-decoration: none;
+        color: white;
+    }
+</style>
+<body>
+    <!-- navbar section -->
+     <div class="nav">
+        <h1>Css FlexBox Demonstation</h1>
+        <div class="nav-links">
+            <a href="#">Home</a>
+            <a href="#">About</a>
+            <a href="#">Services</a>
+            <a href="#">Contact</a>
+        </div>
+     </div>
+
+    <header>
+        <h2>Welcome to our Flexbox Demo</h2>
+        <p>Learn how to create flexible layouts with css flexbox.</p>
+        <button class="button">Get Started</button>
+    </header>
+    <h2 style="text-align: center; font-size: 28px;">Our Features</h2>
+    <div class="feature-container">
+        <div class="flex-item"><img src="Subbu.jpg" height="200" width="300" alt="Feature Image">
+            <div class="flex-content">
+                <h3>Responsive Design</h3>
+                <p>Flexbox makes creating responsive layouts easy and efficient.</p>
+            </div>
+        </div>
+    </div>
+
+   
+    <div class="feature-container">
+        <div class="flex-item"><img src="Subbu.jpg" height="200" width="300" alt="Feature Image">
+            <div class="flex-content">
+                <h3>Responsive Design</h3>
+                <p>Flexbox makes creating responsive layouts easy and efficient.</p>
+            </div>
+        </div>
+    </div>
+
+    
+    <div class="feature-container">
+        <div class="flex-item"><img src="Subbu.jpg" height="200" width="300" alt="Feature Image">
+            <div class="flex-content">
+                <h3>Responsive Design</h3>
+                <p>Flexbox makes creating responsive layouts easy and efficient.</p>
+            </div>
+        </div>
+    </div>
+
+    <h2 style="text-align: center;">Gallery</h2>
+    <div class="image-gallery">
+        <div class="images"><img src="Subbu.jpg" alt="Gallery Image"></div>
+        <div class="images"><img src="Subbu.jpg" alt="Gallery Image"></div>
+        <div class="images"><img src="Subbu.jpg" alt="Gallery Image"></div>
+        <div class="images"><img src="Subbu.jpg" alt="Gallery Image"></div>
+        <div class="images"><img src="Subbu.jpg" alt="Gallery Image"></div>
+        <div class="images"><img src="Subbu.jpg" alt="Gallery Image"></div>
+    </div>
+
+    <footer>
+        <div class="footer-content">
+            <h3>About Us</h3>
+            <p>we are passitionate about teaching css flexbox.</p>
+        </div>
+
+        <div class="footer-content">
+            <h4>Quick Links</h4>
+            <a href="#">Home</a>
+            <a href="#">About</a>
+            <a href="#">Services</a>
+            <a href="#">Contact</a>
+        </div>
+
+        <div class="footer-content">
+            <h3>Contact Us</h3>
+            <p>Email:abc@email.com</p>
+        </div>
+
+    </footer>
+</body>
+</html>
